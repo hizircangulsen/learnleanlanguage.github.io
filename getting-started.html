@@ -7,8 +7,18 @@
 <h3>Lean Playground</h3>
 <p><a href="https://live.lean-lang.org">live.lean-lang.org</a></p>
 <p>The Lean Playground is an online code editor designed for testing Lean code. No installation is required, which is why this guide does not cover locally installing Lean. Playground is a great tool for testing lightweight code before you get serious.</p>
-<h3>Mathematics in Lean</h3>
-<p><a href="https://leanprover-community.github.io/mathematics_in_lean/">Mathematics in Lean</a></p>
-<p>Mathematics in Lean is the primary learning resource for those wanting to learn proof formalization in Lean. The course requires fundamental knowledge of mathematics and is worth the time due to its interactive examples.</p>
+<h3>First Steps in the Playground</h3>
+<p>Each step below can be pasted into the Playground editor. Results appear in the panel beside the code.</p>
+<div class="flow"><b>Step 1: Evaluate</b>
+<p>Lean can run code like any calculator. The result, 4, prints in the side panel.</p>
+<pre><code>#eval 2 + 2</code></pre></div>
+<div class="flow"><b>Step 2: Check</b>
+<p>Lean displays the statement of any existing theorem.</p>
+<pre><code>#check Nat.add_zero</code></pre></div>
+<div class="flow"><b>Step 3: Prove</b>
+<p>A theorem is stated, then proved after the := (relfexivity) symbol.</p>
+<pre><code>theorem my_first_proof (n : Nat) : n + 0 = n := by
+  rfl</code></pre></div>
+<p>If a step is wrong, Lean underlines it in red and explains the error like any other language.</p>
 </main>
 </body></html>
