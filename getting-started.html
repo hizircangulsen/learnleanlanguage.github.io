@@ -16,7 +16,7 @@
 <p>Lean displays the statement of any existing theorem.</p>
 <pre><code>#check Nat.add_zero</code></pre></div>
 <div class="flow"><b>Step 3: Prove</b>
-<p>A theorem is stated, then proved after the := (relfexivity) symbol.</p>
+<p>A theorem is stated, then proved after the := symbol. Here, rfl (reflexivity) closes the proof because both sides are equal by definition.</p>
 <pre><code>theorem my_first_proof (n : Nat) : n + 0 = n := by
   rfl</code></pre></div>
 <p>If a step is wrong, Lean underlines it in red and explains the error like any other language.</p>
