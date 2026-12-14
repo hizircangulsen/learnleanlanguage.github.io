@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Home | Learn Lean Language</title><link rel="stylesheet" href="style.css"></head>
-<body><header><h1>Learn Lean Language</h1><nav aria-label="Main menu"><a href="index.html">Home</a> <a href="getting-started.html">Getting Started</a> <a href="advanced-help.html">Advanced Help</a></nav></header>
+<body><header><h1>Learn Lean Language</h1><nav aria-label="Main menu"><a href="index.html">Home</a> <a href="what-is-lean.html">What is Lean?</a> <a href="getting-started.html">Getting Started</a> <a href="advanced-help.html">Advanced Help</a></nav></header>
 <main>
 <p>Welcome to my personal resource guide for getting started with Lean 4. It begins with a general overview of the guide, including who it's for and basic assumptions of the reader's knowledge. From there, I introduce Lean's basics, and finish with various internet resources to help the Lean journey of readers past this guide.</p>
 <h2>Table of Contents</h2>
 <ol>
 <li><a href="#front-matter">Front Matter</a>
 <ul><li>What's in the Guide</li><li>Who the Guide Is For</li><li>What the Guide Assumes</li><li>How the Guide Is Organized</li></ul></li>
-<li><a href="#what-is-lean">What is Lean?</a>
+<li><a href="what-is-lean.html">What is Lean?</a>
 <ul><li>Lean</li><li>Lean vs. Traditional Proofs</li><li>Side-by-Side Proof</li></ul></li>
 <li><a href="getting-started.html">Getting Started</a>
 <ul><li>Lean Playground</li><li>Mathematics in Lean</li></ul></li>
@@ -24,21 +24,5 @@
 <p>This guide assumes readers are comfortable reading and writing proofs and have basic programming knowledge.</p>
 <h3>How the Guide Is Organized</h3>
 <p>This guide is organized in chronological order: Lean vs traditional proofs, learning Lean's basics, and getting more advanced help.</p>
-<h2 id="what-is-lean">What is Lean?</h2>
-<p>Lean (4) is an open-source programming language and proof assistant that enables correct, maintainable, and formally verified code. Lean is special because as a programming language, it compiles only correct mathematical work. Lean has proven a great help when integrated with artificial intelligence to expedite proofing complex mathematical theorems.</p>
-<p>Traditional proofs are written in natural language for humans, allowing mathematicians to skip what's obvious and focus on theorem. Lean writes proofs in a formal language based on dependent type theory. Each step is precisely stated and checked, meaning compiled proofs contain zero gaps or errors.</p>
-<h3>Traditional Proof vs. Lean 4 Proof</h3>
-<p><b>Claim:</b> For every natural number <i>n</i>, 0 + <i>n</i> = <i>n</i>.</p>
-<div class="cols">
-<div><b>Traditional Proof</b>
-<p><i>Proof.</i> By induction on <i>n</i>.</p>
-<p><b>Base case (n = 0):</b> 0 + 0 = 0 by the definition of addition.</p>
-<p><b>Inductive step:</b> Assume 0 + <i>n</i> = <i>n</i>. Then 0 + (<i>n</i> + 1) = (0 + <i>n</i>) + 1 by the definition of addition, which equals <i>n</i> + 1 by the inductive hypothesis. &#8718;</p></div>
-<div><b>Lean 4 Proof</b>
-<pre><code>theorem zero_add_example (n : Nat) : 0 + n = n := by
-  induction n with
-  | zero => rfl
-  | succ n ih => rw [Nat.add_succ, ih]</code></pre></div>
-</div>
-<p>While a traditional proof is intended for mathematicians and skipping small steps is often justified, a Lean proof is written in a formal language that can be understood by all.</p>
-</main><footer> <a href="getting-started.html">Getting Started</a> | <a href="advanced-help">Advanced Help</a>
+</main>
+</body></html>
